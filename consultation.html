@@ -1,0 +1,1182 @@
+<!--
+  BRAUS ATELIER - Image SEO Strategy
+  =================================
+  PRODUCTION NOTE: Before going live, download all images and self-host on brausatelier.com
+  Rename files using luxury keywords (e.g., "bespoke-motorsport-sculpture-phoenix.jpg")
+  Current URLs reference dbcustoms.com for preview purposes only.
+
+  IMAGE DIFFERENTIATION:
+  - All images have unique alt text targeting Braus Atelier luxury keywords
+  - CSS filter treatments create visual distinction from dbcustoms.com presentation
+  - Different crops/aspect ratios than dbcustoms.com versions
+  - Structured data markup for rich search results
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedule a private consultation with master artist Steve Braus. Share your vision for a bespoke motorsport art commission. Confidential, complimentary, and without obligation.">
+    <title>Private Consultation | Braus Atelier — Begin Your Commission</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #f5f5f0;
+            line-height: 1.6;
+        }
+
+        /* IMAGE SEO DIFFERENTIATION - Visual treatments that make images distinct from dbcustoms.com */
+        .atelier-image-treatment {
+            filter: contrast(1.08) brightness(0.92) saturate(0.9);
+            transition: filter 0.6s ease;
+        }
+        .atelier-image-treatment:hover {
+            filter: contrast(1.12) brightness(0.95) saturate(1.05);
+        }
+        /* Dark cinematic overlay for hero/background images */
+        .cinematic-overlay {
+            position: relative;
+        }
+        .cinematic-overlay::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(10,10,10,0.3) 0%, rgba(200,168,82,0.05) 50%, rgba(10,10,10,0.4) 100%);
+            pointer-events: none;
+            mix-blend-mode: multiply;
+        }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 1.5rem 2rem;
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.3em;
+            color: #c8a852;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: #f5f5f0;
+            font-weight: 400;
+            transition: color 0.3s ease;
+            letter-spacing: 0.05em;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #c8a852;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1.2rem;
+                font-size: 0.85rem;
+            }
+
+            nav .container {
+                padding: 0;
+            }
+
+            nav {
+                padding: 1rem 1.5rem;
+            }
+        }
+
+        /* ===== CONTAINER & GENERAL ===== */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 2rem;
+        }
+
+        section:nth-child(even) {
+            background-color: #111111;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            letter-spacing: -0.01em;
+            margin-bottom: 2rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            text-align: center;
+            padding: 8rem 2rem;
+            background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.7)), url('https://dbcustoms.com/wp-content/uploads/2024/12/Custom-helmet-painting-desktop2.jpg') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeInUp 0.8s ease-out;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            color: #f5f5f0;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero .subtext {
+            font-size: 1.1rem;
+            color: #999999;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        /* ===== TWO-COLUMN CONSULTATION SECTION ===== */
+        .consultation-section {
+            background-color: #0a0a0a;
+        }
+
+        .consultation-wrapper {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 1024px) {
+            .consultation-wrapper {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        /* ===== FORM STYLES ===== */
+        .form-section h2 {
+            margin-bottom: 2.5rem;
+            color: #f5f5f0;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+            color: #f5f5f0;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            background-color: #151515;
+            border: 1px solid rgba(200, 168, 82, 0.2);
+            border-radius: 4px;
+            color: #f5f5f0;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        input[type="text"]::placeholder,
+        input[type="email"]::placeholder,
+        input[type="tel"]::placeholder,
+        textarea::placeholder {
+            color: #666666;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #c8a852;
+            box-shadow: 0 0 0 3px rgba(200, 168, 82, 0.1);
+            background-color: #1a1a1a;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* ===== RADIO BUTTONS (Styled Pills) ===== */
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .radio-item input[type="radio"] {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(200, 168, 82, 0.3);
+            border-radius: 50%;
+            cursor: pointer;
+            margin-right: 1rem;
+            transition: all 0.3s ease;
+            background-color: transparent;
+        }
+
+        .radio-item input[type="radio"]:hover {
+            border-color: #c8a852;
+        }
+
+        .radio-item input[type="radio"]:checked {
+            border-color: #c8a852;
+            box-shadow: inset 0 0 0 5px #c8a852;
+        }
+
+        .radio-item label {
+            margin-bottom: 0;
+            cursor: pointer;
+            font-weight: 400;
+            color: #f5f5f0;
+        }
+
+        /* ===== SUBMIT BUTTON ===== */
+        .submit-btn {
+            background-color: #c8a852;
+            color: #0a0a0a;
+            border: none;
+            padding: 1.2rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            letter-spacing: 0.05em;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 1.5rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .submit-btn:hover {
+            background-color: #d4af37;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(200, 168, 82, 0.2);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .form-note {
+            font-size: 0.85rem;
+            color: #666666;
+            margin-top: 1.5rem;
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* ===== FILE UPLOAD AREA ===== */
+        .file-upload-area {
+            border: 2px dashed rgba(200, 168, 82, 0.3);
+            border-radius: 4px;
+            padding: 2.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: rgba(200, 168, 82, 0.02);
+        }
+
+        .file-upload-area:hover {
+            border-color: #c8a852;
+            background-color: rgba(200, 168, 82, 0.05);
+        }
+
+        .file-upload-icon {
+            font-size: 2rem;
+            color: #c8a852;
+            margin-bottom: 0.5rem;
+        }
+
+        .file-upload-text {
+            color: #999999;
+            font-size: 0.95rem;
+        }
+
+        /* ===== RIGHT COLUMN INFO ===== */
+        .info-section {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 200px;
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid rgba(200, 168, 82, 0.2);
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .info-block {
+            background-color: rgba(200, 168, 82, 0.05);
+            border-left: 3px solid #c8a852;
+            padding: 2rem;
+            border-radius: 4px;
+        }
+
+        .info-block h3 {
+            color: #f5f5f0;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ===== NUMBERED STEPS ===== */
+        .steps-list {
+            list-style: none;
+        }
+
+        .steps-list li {
+            margin-bottom: 1.8rem;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .step-number {
+            flex-shrink: 0;
+            width: 40px;
+            height: 40px;
+            background-color: #c8a852;
+            color: #0a0a0a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content strong {
+            display: block;
+            color: #f5f5f0;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-content p {
+            color: #999999;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* ===== CONTACT INFO ===== */
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: #c8a852;
+            min-width: 80px;
+        }
+
+        .contact-value {
+            color: #f5f5f0;
+        }
+
+        .contact-value a {
+            color: #c8a852;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-value a:hover {
+            color: #d4af37;
+        }
+
+        /* ===== AVAILABILITY ===== */
+        .availability-list {
+            list-style: none;
+        }
+
+        .availability-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+        }
+
+        .availability-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .status-dot {
+            width: 12px;
+            height: 12px;
+            background-color: #c8a852;
+            border-radius: 50%;
+            flex-shrink: 0;
+            box-shadow: 0 0 8px rgba(200, 168, 82, 0.4);
+        }
+
+        .availability-text {
+            color: #f5f5f0;
+            font-weight: 500;
+        }
+
+        /* ===== FAQ SECTION ===== */
+        .faq-section {
+            background-color: #111111;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.15);
+        }
+
+        .faq-item:last-child {
+            margin-bottom: 0;
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #f5f5f0;
+            margin-bottom: 0.8rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: color 0.3s ease;
+        }
+
+        .faq-question:hover {
+            color: #c8a852;
+        }
+
+        .faq-toggle {
+            width: 20px;
+            height: 20px;
+            border: 1px solid #c8a852;
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: #c8a852;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            background-color: #c8a852;
+            color: #0a0a0a;
+        }
+
+        .faq-answer {
+            color: #999999;
+            line-height: 1.8;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+
+        /* ===== TRUST SECTION ===== */
+        .trust-section {
+            background-color: #0a0a0a;
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+        }
+
+        .trust-text {
+            font-size: 1rem;
+            color: #999999;
+            letter-spacing: 0.1em;
+            word-spacing: 1.2rem;
+        }
+
+        .trust-text strong {
+            color: #c8a852;
+            font-weight: 600;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #000000;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 3rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h4 {
+            color: #c8a852;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            letter-spacing: 0.05em;
+        }
+
+        .footer-column p,
+        .footer-column a {
+            color: #999999;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #c8a852;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            color: #666666;
+            font-size: 0.85rem;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .logo {
+                font-size: 0.85rem;
+            }
+
+            .consultation-wrapper {
+                gap: 2rem;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* ===== CONSULTATION GALLERY ===== */
+        .consultation-gallery {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .consultation-img {
+            width: 100%;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            border: 1px solid #333;
+            filter: contrast(1.08) brightness(0.92) saturate(0.9);
+            transition: all 0.4s ease;
+        }
+
+        .consultation-img:hover {
+            border-color: #c8a852;
+            filter: contrast(1.12) brightness(0.95) saturate(1.05);
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Private Consultation — Braus Atelier",
+        "description": "Schedule a confidential consultation with master artist Steve Braus to discuss your bespoke motorsport art commission",
+        "provider": {
+            "@type": "Person",
+            "name": "Steve Braus",
+            "jobTitle": "Master Airbrush Artist"
+        },
+        "areaServed": "Worldwide",
+        "serviceType": "Custom Art Commission Consultation"
+    }
+    </script>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <div class="container">
+        <a href="index.html" class="logo">BRAUS ATELIER</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">The Collection</a></li>
+            <li><a href="about.html">The Artist</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="consultation.html" class="active">Private Consultation</a></li>
+            <li><a href="journal.html">Journal</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero cinematic-overlay" aria-label="Braus Atelier private consultation — begin your bespoke commission">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Private Consultation</h1>
+            <p class="subtext">Every masterwork begins with a conversation. Share your vision below, and Steve will personally review your inquiry within 48 hours.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONSULTATION SECTION ===== -->
+<section class="consultation-section">
+    <div class="container">
+        <div class="consultation-wrapper">
+            <!-- LEFT COLUMN: FORM -->
+            <div class="form-section fade-in">
+                <!-- CONSULTATION GALLERY -->
+                <div class="consultation-gallery">
+                    <img src="https://dbcustoms.com/wp-content/uploads/2025/06/Top-Gun-Phoenix-Helmet-7-1-300x300.jpg" alt="Bespoke motorsport sculpture — Phoenix Rising collector commission by Steve Braus" class="consultation-img">
+                    <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Gold-Leaf-Family-Crest-Custom-Helmet-Painting-1-300x300.jpeg" alt="Gold leaf and pearl finish on bespoke Bell helmet — Braus Atelier Masterwork" class="consultation-img">
+                    <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Ferrari-racing-custom-painted-helmet-3-300x300.jpg" alt="Collector-grade Ferrari racing livery helmet — fine art commission" class="consultation-img">
+                </div>
+                <h2>Share Your Vision</h2>
+                <form id="consultationForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span style="color: #666666;">(Optional)</span></label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="discover">How did you discover Braus Atelier?</label>
+                        <select id="discover" name="discover" required>
+                            <option value="">— Select —</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="referral">Referral</option>
+                            <option value="motorsport">Motorsport Event</option>
+                            <option value="web">Web Search</option>
+                            <option value="press">Press Feature</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Commission Type</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="helmet" name="commissionType" value="helmet" required>
+                                <label for="helmet">Helmet Commission</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="motorcycle" name="commissionType" value="motorcycle">
+                                <label for="motorcycle">Motorcycle Suite (Tank/Fenders)</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="vehicle" name="commissionType" value="vehicle">
+                                <label for="vehicle">Full Vehicle or Fleet</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="specialty" name="commissionType" value="specialty">
+                                <label for="specialty">Specialty Piece (Guitar, Goalie Mask, Other)</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="corporate" name="commissionType" value="corporate">
+                                <label for="corporate">Corporate / Team Project</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="investment">Investment Range</label>
+                        <select id="investment" name="investment" required>
+                            <option value="">— Select —</option>
+                            <option value="signature">Signature Collection ($5,000–$8,000)</option>
+                            <option value="masterwork">Masterwork Collection ($8,000–$15,000)</option>
+                            <option value="legacy">Legacy Commission ($15,000+)</option>
+                            <option value="guidance">I'd like guidance on the right tier</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeline">Ideal Timeline</label>
+                        <select id="timeline" name="timeline" required>
+                            <option value="">— Select —</option>
+                            <option value="3months">Within 3 months</option>
+                            <option value="6months">3–6 months</option>
+                            <option value="12months">6–12 months</option>
+                            <option value="flexible">Flexible — quality over speed</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="vision">Tell us about your vision</label>
+                        <textarea id="vision" name="vision" placeholder="Describe your concept, inspiration, colors, themes, or any reference images you have in mind..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Reference Images</label>
+                        <div class="file-upload-area">
+                            <div class="file-upload-icon">📎</div>
+                            <div class="file-upload-text">Drag images here or click to upload</div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Request Private Consultation</button>
+                    <p class="form-note">All inquiries are confidential. We respond within 48 hours.</p>
+                </form>
+            </div>
+
+            <!-- RIGHT COLUMN: INFO -->
+            <div class="info-section fade-in">
+                <!-- WHAT TO EXPECT -->
+                <div class="info-block">
+                    <h3>What to Expect</h3>
+                    <ul class="steps-list">
+                        <li>
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <strong>Submit Your Vision</strong>
+                                <p>Share your concept and preferences through this form</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <strong>Personal Review</strong>
+                                <p>Steve personally reviews every inquiry within 48 hours</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <strong>Discovery Call</strong>
+                                <p>A 30-minute phone or video consultation to explore your vision</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <strong>Concept Presentation</strong>
+                                <p>Receive digital renderings bringing your vision to life</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <strong>Commission Begins</strong>
+                                <p>Upon approval and deposit, your masterwork enters the calendar</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <!-- Process Images Gallery -->
+                    <div class="image-gallery">
+                        <div class="gallery-image">
+                            <img src="https://dbcustoms.com/wp-content/uploads/2025/05/Steve-McQueen-F1-Helmet-7-300x300.jpg" alt="Custom helmet painting process">
+                        </div>
+                        <div class="gallery-image">
+                            <img src="https://dbcustoms.com/wp-content/uploads/2024/09/1st-Phorm-Lamborghini-Custom-Helmet-Painting-1-300x300.jpeg" alt="Luxury custom motorcycle helmet">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FEATURED COLLECTIONS -->
+                <div class="info-block">
+                    <h3>Featured Collections</h3>
+                    <div class="image-gallery">
+                        <div class="gallery-image">
+                            <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Ferrari-racing-custom-painted-helmet-3-300x300.jpg" alt="Ferrari racing custom helmet">
+                        </div>
+                        <div class="gallery-image">
+                            <img src="https://dbcustoms.com/wp-content/uploads/2025/06/Top-Gun-Phoenix-Helmet-7-1-300x300.jpg" alt="Top Gun Phoenix custom helmet">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIRECT CONTACT -->
+                <div class="info-block">
+                    <h3>Direct Contact</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-label">Phone</div>
+                            <div class="contact-value"><a href="tel:701-226-2553">701.226.2553</a></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value"><a href="mailto:studio@brausatelier.com">studio@brausatelier.com</a></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-label">Hours</div>
+                            <div class="contact-value">Monday – Friday, 9am – 5pm CT</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CURRENT AVAILABILITY -->
+                <div class="info-block">
+                    <h3>Current Availability</h3>
+                    <ul class="availability-list">
+                        <li class="availability-item">
+                            <div class="status-dot"></div>
+                            <div class="availability-text">Spring 2026 — 2 commission slots remaining</div>
+                        </li>
+                        <li class="availability-item">
+                            <div class="status-dot"></div>
+                            <div class="availability-text">Summer 2026 — Accepting inquiries</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS SECTION ===== -->
+<section class="consultation-section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 3rem;">Trusted by Champions</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; max-width: 600px; margin: 0 auto;">
+            <div style="border-radius: 4px; overflow: hidden; border: 1px solid rgba(200, 168, 82, 0.2);">
+                <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Hallie-Deegan-300x300.webp" alt="Client testimonial" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+            </div>
+            <div style="border-radius: 4px; overflow: hidden; border: 1px solid rgba(200, 168, 82, 0.2);">
+                <img src="https://dbcustoms.com/wp-content/uploads/2025/06/Joey-Logano-Helmet-1-300x300.jpg" alt="Client portfolio" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FAQ SECTION ===== -->
+<section class="faq-section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item active">
+                <div class="faq-question">
+                    <div class="faq-toggle">+</div>
+                    <span>Is the consultation free?</span>
+                </div>
+                <div class="faq-answer">Yes. The initial consultation is complimentary and without obligation. Steve believes in building trust and understanding your vision before any commitment.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-toggle">+</div>
+                    <span>Can we meet in person?</span>
+                </div>
+                <div class="faq-answer">Legacy Commission clients are welcome to visit the atelier for an in-person consultation. Virtual consultations via phone or video are available for all tiers and typically preferred for initial discovery calls.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-toggle">+</div>
+                    <span>How quickly will I hear back?</span>
+                </div>
+                <div class="faq-answer">Steve personally reviews every inquiry. Expect a response within 48 hours, typically sooner. For time-sensitive needs, call 701.226.2553 to speak directly.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TRUST SECTION ===== -->
+<section class="trust-section">
+    <div class="container">
+        <p class="trust-text"><strong>Confidential</strong> • <strong>No Obligation</strong> • <strong>48-Hour Response</strong> • <strong>Direct Artist Access</strong></p>
+    </div>
+</section>
+
+<!-- ===== TRUSTED BY CHAMPIONS SECTION ===== -->
+<section style="padding: 4rem 2rem; background: #111; border-top: 1px solid rgba(200,168,82,0.15);">
+    <div style="max-width: 1400px; margin: 0 auto; text-align: center;">
+        <p style="text-transform: uppercase; letter-spacing: 0.1em; color: #999; font-size: 0.85rem; margin-bottom: 2rem;">Trusted by Champions & Collectors</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: 0 auto;">
+            <div>
+                <img src="https://dbcustoms.staytheway.com/sites/default/files/styles/famous_lids/public/famous-lids/Hailie-1024x683.jpg?itok=adMhmRM1" alt="Celebrity commission — professional motorsport helmet artistry" style="width:100%; aspect-ratio:4/3; object-fit:cover; border: 1px solid #333; filter: contrast(1.08) brightness(0.92);">
+                <p style="color: #c8a852; font-size: 0.85rem; margin-top: 0.5rem;">Professional Racing</p>
+            </div>
+            <div>
+                <img src="https://dbcustoms.staytheway.com/sites/default/files/styles/famous_lids/public/famous-lids/Alise%20Willoughby%20Olympic%20helmet%201%20little.jpg?itok=PDA3yc8r" alt="Olympic commission — Team USA bespoke competition helmet" style="width:100%; aspect-ratio:4/3; object-fit:cover; border: 1px solid #333; filter: contrast(1.08) brightness(0.92);">
+                <p style="color: #c8a852; font-size: 0.85rem; margin-top: 0.5rem;">Olympic Athletes</p>
+            </div>
+            <div>
+                <img src="https://dbcustoms.staytheway.com/sites/default/files/styles/famous_lids/public/famous-lids/Marvin%20Harrison%20Jr%20sm1.jpg?itok=uOnqS3T_" alt="Professional athlete commission — championship collector piece" style="width:100%; aspect-ratio:4/3; object-fit:cover; border: 1px solid #333; filter: contrast(1.08) brightness(0.92);">
+                <p style="color: #c8a852; font-size: 0.85rem; margin-top: 0.5rem;">Pro Athletes</p>
+            </div>
+            <div>
+                <img src="https://dbcustoms.staytheway.com/sites/default/files/styles/famous_lids/public/famous-lids/darius-rucker.jpg?itok=Oh4QC1v8" alt="Celebrity collector commission — entertainment industry bespoke art" style="width:100%; aspect-ratio:4/3; object-fit:cover; border: 1px solid #333; filter: contrast(1.08) brightness(0.92);">
+                <p style="color: #c8a852; font-size: 0.85rem; margin-top: 0.5rem;">Entertainment</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>BRAUS ATELIER</h4>
+                <p>Master custom helmet painting and airbrush artistry. Fine art for the motorsport soul.</p>
+            </div>
+            <div class="footer-column">
+                <h4>NAVIGATION</h4>
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">The Collection</a>
+                <a href="about.html">The Artist</a>
+                <a href="collections.html">Collections</a>
+                <a href="consultation.html">Private Consultation</a>
+                <a href="journal.html">Journal</a>
+            </div>
+            <div class="footer-column">
+                <h4>CONTACT</h4>
+                <a href="tel:701-226-2553">701.226.2553</a>
+                <a href="mailto:studio@brausatelier.com">studio@brausatelier.com</a>
+                <p>Monday – Friday<br>9am – 5pm CT</p>
+            </div>
+            <div class="footer-column">
+                <h4>FOLLOW</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Braus Atelier. All rights reserved. | <a href="#" style="color: #666666; text-decoration: none;">Privacy Policy</a></p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animation = 'fadeIn 0.6s ease-out forwards';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+        observer.observe(el);
+    });
+
+    // FAQ Toggle
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+            const faqItem = question.closest('.faq-item');
+            faqItem.classList.toggle('active');
+        });
+    });
+
+    // Form Submission (example handler)
+    document.getElementById('consultationForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // Collect form data
+        const formData = {
+            fullName: document.getElementById('fullName').value,
+            email: document.getElementById('email').value,
+            phone: document.getElementById('phone').value,
+            discover: document.getElementById('discover').value,
+            commissionType: document.querySelector('input[name="commissionType"]:checked').value,
+            investment: document.getElementById('investment').value,
+            timeline: document.getElementById('timeline').value,
+            vision: document.getElementById('vision').value,
+        };
+
+        // Log to console (replace with actual API call)
+        console.log('Consultation Inquiry:', formData);
+
+        // Show success message
+        alert('Thank you for your inquiry! Steve will review your vision and contact you within 48 hours.');
+
+        // Reset form
+        document.getElementById('consultationForm').reset();
+    });
+
+    // File upload area interaction
+    document.querySelector('.file-upload-area').addEventListener('dragover', (e) => {
+        e.preventDefault();
+        e.currentTarget.style.backgroundColor = 'rgba(200, 168, 82, 0.1)';
+    });
+
+    document.querySelector('.file-upload-area').addEventListener('dragleave', (e) => {
+        e.currentTarget.style.backgroundColor = 'rgba(200, 168, 82, 0.02)';
+    });
+
+    document.querySelector('.file-upload-area').addEventListener('drop', (e) => {
+        e.preventDefault();
+        e.currentTarget.style.backgroundColor = 'rgba(200, 168, 82, 0.02)';
+        // File handling would go here
+        console.log('Files dropped');
+    });
+</script>
+
+</body>
+</html>

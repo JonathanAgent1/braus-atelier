@@ -1,0 +1,1147 @@
+<!--
+  BRAUS ATELIER - Image SEO Strategy
+  =================================
+  PRODUCTION NOTE: Before going live, download all images and self-host on brausatelier.com
+  Rename files using luxury keywords (e.g., "bespoke-motorsport-sculpture-phoenix.jpg")
+  Current URLs reference dbcustoms.com for preview purposes only.
+
+  IMAGE DIFFERENTIATION:
+  - All images have unique alt text targeting Braus Atelier luxury keywords
+  - CSS filter treatments create visual distinction from dbcustoms.com presentation
+  - Different crops/aspect ratios than dbcustoms.com versions
+  - Structured data markup for rich search results
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master artist Steve Braus creates collector-grade wearable motorsport sculpture. Bespoke helmet artistry, luxury custom painting, and fine art commissions. Limited availability.">
+    <meta property="og:title" content="Braus Atelier | Bespoke Motorsport Art & Luxury Helmet Commissions">
+    <meta property="og:description" content="Master artist Steve Braus creates collector-grade wearable motorsport sculpture. Limited commissions accepted each season.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brausatelier.com">
+    <meta property="og:image" content="https://brausatelier.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Braus Atelier | Bespoke Motorsport Art & Luxury Helmet Commissions">
+    <meta name="twitter:description" content="Master artist Steve Braus creates collector-grade wearable motorsport sculpture. Limited commissions accepted each season.">
+    <title>Braus Atelier | Bespoke Motorsport Art & Luxury Helmet Commissions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* IMAGE SEO DIFFERENTIATION - Visual treatments that make images distinct from dbcustoms.com */
+        .atelier-image-treatment {
+            filter: contrast(1.08) brightness(0.92) saturate(0.9);
+            transition: filter 0.6s ease;
+        }
+        .atelier-image-treatment:hover {
+            filter: contrast(1.12) brightness(0.95) saturate(1.05);
+        }
+        /* Dark cinematic overlay for hero/background images */
+        .cinematic-overlay {
+            position: relative;
+        }
+        .cinematic-overlay::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(10,10,10,0.3) 0%, rgba(200,168,82,0.05) 50%, rgba(10,10,10,0.4) 100%);
+            pointer-events: none;
+            mix-blend-mode: multiply;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #f5f5f0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #f5f5f0;
+        }
+
+        .secondary-text {
+            color: #999999;
+            font-size: 0.95rem;
+        }
+
+        /* COLORS & ACCENTS */
+        .gold {
+            color: #c8a852;
+        }
+
+        .gold-accent {
+            border-color: #c8a852;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            color: #c8a852;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #f5f5f0;
+            transition: color 0.3s ease;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 0.25rem;
+        }
+
+        .nav-links a:hover {
+            color: #c8a852;
+            border-bottom-color: #c8a852;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1.25rem;
+            }
+
+            .nav-links a {
+                font-size: 0.75rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav-container {
+                padding: 1rem 1.5rem;
+            }
+
+            .nav-links {
+                gap: 0.8rem;
+            }
+
+            .nav-links a {
+                font-size: 0.65rem;
+                letter-spacing: 0.06em;
+            }
+
+            .logo {
+                font-size: 0.95rem;
+            }
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            border: 1px solid #c8a852;
+            background: transparent;
+            color: #c8a852;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #c8a852;
+            color: #0a0a0a;
+        }
+
+        .btn-secondary {
+            color: #999999;
+            border-color: #999999;
+        }
+
+        .btn-secondary:hover {
+            color: #c8a852;
+            border-color: #c8a852;
+        }
+
+        /* LAYOUT */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 6rem 2rem;
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 4rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 3rem 1.5rem;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            margin-top: 70px;
+            min-height: calc(100vh - 70px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.7) 0%, rgba(17, 17, 17, 0.8) 100%),
+                        url('https://dbcustoms.com/wp-content/uploads/2024/12/Custom-helmet-painting-desktop2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero[aria-label] {
+            /* aria-label for background image */
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(200, 168, 82, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .hero h1 {
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #f5f5f0 0%, #c8a852 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subhead {
+            font-size: 1.1rem;
+            color: #999999;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero-cta .btn {
+            animation: fadeInUp 1.4s ease-out;
+        }
+
+        .explore-link {
+            color: #c8a852;
+            font-size: 0.95rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1.6s ease-out;
+        }
+
+        .explore-link:hover {
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                margin-top: 70px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subhead {
+                font-size: 0.95rem;
+            }
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse-gold {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(200, 168, 82, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 10px rgba(200, 168, 82, 0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+
+        /* SOCIAL PROOF BAR */
+        .social-proof {
+            background: linear-gradient(90deg, #111111 0%, #0a0a0a 100%);
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 3rem 2rem;
+            overflow: hidden;
+        }
+
+        .proof-label {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #999999;
+        }
+
+        .proof-scroll {
+            display: flex;
+            gap: 3rem;
+            animation: scroll-infinite 20s linear infinite;
+            white-space: nowrap;
+        }
+
+        .proof-item {
+            color: #c8a852;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            flex-shrink: 0;
+        }
+
+        @keyframes scroll-infinite {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* ATELIER DIFFERENCE SECTION */
+        .difference-section {
+            background-color: #0a0a0a;
+            background-image:
+                linear-gradient(135deg, rgba(10, 10, 10, 0.9) 0%, rgba(10, 10, 10, 0.9) 100%),
+                url('https://dbcustoms.com/wp-content/uploads/2024/09/Ferrari-racing-custom-painted-helmet-3-300x300.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .difference-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: #111111;
+            padding: 2.5rem;
+            border-top: 3px solid #c8a852;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(200, 168, 82, 0.15);
+        }
+
+        .card h3 {
+            color: #c8a852;
+            margin-bottom: 1rem;
+            font-size: 1.35rem;
+        }
+
+        .card p {
+            color: #999999;
+            line-height: 1.8;
+        }
+
+        /* FEATURED WORKS */
+        .featured-section {
+            background-color: #111111;
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .featured-card {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background: linear-gradient(135deg, #1a1a1a 0%, #222222 100%);
+            border: 2px solid #333333;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .featured-card:hover {
+            border-color: #c8a852;
+            box-shadow: 0 0 30px rgba(200, 168, 82, 0.2);
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1a1a1a 0%, #222222 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666666;
+            font-size: 1rem;
+            text-align: center;
+            padding: 2rem;
+            background-size: cover;
+            background-position: center;
+            object-fit: cover;
+        }
+
+        .featured-card:nth-child(1) .featured-image {
+            background-image: url('https://dbcustoms.com/wp-content/uploads/2025/06/Top-Gun-Phoenix-Helmet-7-1-300x300.jpg');
+            color: transparent;
+        }
+
+        .featured-card:nth-child(2) .featured-image {
+            background-image: url('https://dbcustoms.com/wp-content/uploads/2025/06/Lewis-Hamilton-Helmet-9-300x300.jpg');
+            color: transparent;
+        }
+
+        .featured-card:nth-child(3) .featured-image {
+            background-image: url('https://dbcustoms.com/wp-content/uploads/2024/09/Gold-Leaf-Family-Crest-Custom-Helmet-Painting-1-300x300.jpeg');
+            color: transparent;
+        }
+
+        .featured-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(180deg, transparent 0%, rgba(10, 10, 10, 0.95) 60%);
+            padding: 2rem;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .featured-card:hover .featured-overlay {
+            opacity: 1;
+        }
+
+        .featured-title {
+            color: #f5f5f0;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .featured-link {
+            color: #c8a852;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* PROCESS TIMELINE */
+        .process-section {
+            background-color: #0a0a0a;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        @media (min-width: 769px) {
+            .timeline::before {
+                content: '';
+                position: absolute;
+                top: 40px;
+                left: 0;
+                right: 0;
+                height: 2px;
+                background: linear-gradient(90deg, transparent 0%, #c8a852 10%, #c8a852 90%, transparent 100%);
+                z-index: 0;
+            }
+        }
+
+        .timeline-step {
+            position: relative;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: #111111;
+            border: 2px solid #c8a852;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #c8a852;
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            margin: 0 auto 1.5rem;
+        }
+
+        .timeline-step h4 {
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+            color: #f5f5f0;
+        }
+
+        .timeline-step p {
+            color: #999999;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                display: none;
+            }
+
+            .timeline {
+                gap: 1.5rem;
+            }
+        }
+
+        /* WAITLIST CTA */
+        .waitlist-section {
+            background-color: #111111;
+            border-top: 2px solid #c8a852;
+            border-bottom: 2px solid #c8a852;
+        }
+
+        .waitlist-container {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .waitlist-container h2 {
+            margin-bottom: 1rem;
+        }
+
+        .waitlist-subtitle {
+            color: #999999;
+            margin-bottom: 2.5rem;
+            font-size: 1.05rem;
+        }
+
+        .waitlist-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .waitlist-form input {
+            padding: 1rem 1.5rem;
+            background: #0a0a0a;
+            border: 1px solid #333333;
+            color: #f5f5f0;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .waitlist-form input::placeholder {
+            color: #666666;
+        }
+
+        .waitlist-form input:focus {
+            outline: none;
+            border-color: #c8a852;
+            box-shadow: 0 0 20px rgba(200, 168, 82, 0.1);
+        }
+
+        .waitlist-note {
+            color: #666666;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .waitlist-form {
+                flex-direction: column;
+            }
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0a0a0a;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            color: #c8a852;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section a {
+            color: #999999;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #c8a852;
+        }
+
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: #999999;
+            font-size: 0.9rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: #111111;
+            border: 1px solid #333333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999999;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon:hover {
+            background: #c8a852;
+            border-color: #c8a852;
+            color: #0a0a0a;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-credit {
+            color: #666666;
+            font-size: 0.8rem;
+        }
+
+        .footer-credit a {
+            color: #999999;
+        }
+
+        .footer-credit a:hover {
+            color: #c8a852;
+        }
+
+        .copyright {
+            color: #666666;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* RESPONSIVE ADJUSTMENTS */
+        @media (max-width: 600px) {
+            .difference-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* SCROLL-TRIGGERED ANIMATIONS */
+        .observe {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .observe.visible {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Braus Atelier | Bespoke Motorsport Art",
+        "description": "Master artist Steve Braus creates collector-grade wearable motorsport sculpture.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Braus Atelier",
+            "url": "https://brausatelier.com"
+        },
+        "mainEntity": {
+            "@type": "VisualArtwork",
+            "name": "Bespoke Motorsport Art Collection",
+            "artist": {
+                "@type": "Person",
+                "name": "Steve Braus"
+            },
+            "artMedium": "Airbrush, paint, gold leaf on helmet/automotive surfaces",
+            "artform": "Wearable motorsport sculpture"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">BRAUS ATELIER</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">The Collection</a></li>
+                <li><a href="about.html">The Artist</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="consultation.html">Private Consultation</a></li>
+                <li><a href="journal.html">Journal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero cinematic-overlay" aria-label="Braus Atelier — bespoke motorsport art studio collection">
+        <div class="hero-content">
+            <h1>Where Motorsport Meets Fine Art</h1>
+            <p class="hero-subhead">Bespoke helmet artistry and wearable motorsport sculpture by master artist Steve Braus. Limited commissions accepted each season.</p>
+            <div class="hero-cta">
+                <a href="consultation.html" class="btn">Begin Your Commission</a>
+                <a href="portfolio.html" class="explore-link">Explore The Collection <span>→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF BAR -->
+    <section class="social-proof">
+        <div class="proof-label">As Featured In</div>
+        <div class="proof-scroll">
+            <span class="proof-item">American Federation of Motorcyclists</span>
+            <span class="proof-item">Championship Show Cars</span>
+            <span class="proof-item">Professional Racing Teams</span>
+            <span class="proof-item">Collector Galleries</span>
+            <span class="proof-item">American Federation of Motorcyclists</span>
+            <span class="proof-item">Championship Show Cars</span>
+            <span class="proof-item">Professional Racing Teams</span>
+            <span class="proof-item">Collector Galleries</span>
+        </div>
+    </section>
+
+    <!-- THE ATELIER DIFFERENCE -->
+    <section class="difference-section">
+        <div class="container">
+            <h2 class="observe">The Atelier Difference</h2>
+            <div class="difference-grid">
+                <div class="card observe">
+                    <h3>Bespoke Vision</h3>
+                    <p class="secondary-text">Every commission begins with your story. Through private consultation, we translate your vision into a one-of-one masterwork.</p>
+                </div>
+                <div class="card observe">
+                    <h3>Master Craftsmanship</h3>
+                    <p class="secondary-text">50+ hours of meticulous artistry using premium House of Kolor and PPG finishes, gold leaf, and museum-grade clear coats.</p>
+                </div>
+                <div class="card observe">
+                    <h3>Collector Grade</h3>
+                    <p class="secondary-text">Each piece is signed, numbered, and delivered with a certificate of authenticity. Your investment in wearable art, preserved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED WORKS -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="observe">Featured Works</h2>
+            <div class="featured-grid">
+                <div class="featured-card observe" aria-label="Bespoke motorsport sculpture — Phoenix Rising collector commission by Steve Braus">
+                    <div class="featured-image atelier-image-treatment">[The Phoenix Rising — Championship Arai]</div>
+                    <div class="featured-overlay">
+                        <div class="featured-title">The Phoenix Rising — Championship Arai</div>
+                        <a href="#" class="featured-link">View Commission Story →</a>
+                    </div>
+                </div>
+                <div class="featured-card observe" aria-label="Museum-grade wearable art — Lewis Hamilton tribute helmet by master artist Steve Braus">
+                    <div class="featured-image atelier-image-treatment">[Midnight Spectre — Harley Heritage Suite]</div>
+                    <div class="featured-overlay">
+                        <div class="featured-title">Midnight Spectre — Harley Heritage Suite</div>
+                        <a href="#" class="featured-link">View Commission Story →</a>
+                    </div>
+                </div>
+                <div class="featured-card observe" aria-label="Gold leaf and pearl finish on bespoke Bell helmet — Braus Atelier Masterwork Collection">
+                    <div class="featured-image atelier-image-treatment">[Gold Standard — Corporate Racing Livery]</div>
+                    <div class="featured-overlay">
+                        <div class="featured-title">Gold Standard — Corporate Racing Livery</div>
+                        <a href="#" class="featured-link">View Commission Story →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE PROCESS -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="observe">The Atelier Process</h2>
+            <div class="timeline">
+                <div class="timeline-step observe">
+                    <div class="step-number">1</div>
+                    <h4>Private Consultation</h4>
+                    <p class="secondary-text">Discover your vision and establish the creative direction for your commission.</p>
+                </div>
+                <div class="timeline-step observe">
+                    <div class="step-number">2</div>
+                    <h4>Concept & Vision</h4>
+                    <p class="secondary-text">We develop detailed design concepts and refine your bespoke masterwork.</p>
+                </div>
+                <div class="timeline-step observe">
+                    <div class="step-number">3</div>
+                    <h4>Master Artistry</h4>
+                    <p class="secondary-text">50+ hours of meticulous hand-painted creation and fine art techniques.</p>
+                </div>
+                <div class="timeline-step observe">
+                    <div class="step-number">4</div>
+                    <h4>Reveal & Delivery</h4>
+                    <p class="secondary-text">Your finished masterwork arrives with certificate of authenticity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTOR WAITLIST CTA -->
+    <section class="waitlist-section">
+        <div class="container">
+            <div class="waitlist-container observe">
+                <h2>Join the Private Preview List</h2>
+                <p class="waitlist-subtitle">Be first to see new commissions and limited edition drops.</p>
+                <form class="waitlist-form" onsubmit="handleWaitlist(event)">
+                    <input
+                        type="email"
+                        placeholder="your@email.com"
+                        required
+                        aria-label="Email address for waitlist"
+                    >
+                    <button type="submit" class="btn">Request Access</button>
+                </form>
+                <p class="waitlist-note">We accept a limited number of commissions each season.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Braus Atelier</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">The Collection</a></li>
+                        <li><a href="about.html">The Artist</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="consultation.html">Private Consultation</a></li>
+                        <li><a href="journal.html">Journal</a></li>
+                        <li><a href="#">Commission Pricing</a></li>
+                        <li><a href="#">Care & Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <a href="tel:+17012262553">701.226.2553</a>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span>
+                            <a href="mailto:studio@brausatelier.com">studio@brausatelier.com</a>
+                        </div>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://instagram.com" class="social-icon" title="Instagram" target="_blank">IG</a>
+                        <a href="https://youtube.com" class="social-icon" title="YouTube" target="_blank">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-credit">
+                    By the master artist behind <a href="#">DB Customs</a>
+                </div>
+                <div class="copyright">
+                    © 2026 Braus Atelier. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // INTERSECTION OBSERVER FOR SCROLL ANIMATIONS
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Optional: stop observing after animation
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with 'observe' class
+        document.querySelectorAll('.observe').forEach(el => {
+            observer.observe(el);
+        });
+
+        // WAITLIST FORM HANDLER
+        function handleWaitlist(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('input[type="email"]').value;
+
+            // Show confirmation (in production, this would submit to a backend)
+            const btn = event.target.querySelector('.btn');
+            const originalText = btn.textContent;
+            btn.textContent = 'Email Received ✓';
+            btn.style.background = '#c8a852';
+            btn.style.color = '#0a0a0a';
+
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.background = '';
+                btn.style.color = '';
+                event.target.reset();
+            }, 3000);
+        }
+
+        // SMOOTH SCROLL BEHAVIOR (already set in CSS, but this enhances it)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

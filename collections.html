@@ -1,0 +1,1055 @@
+<!--
+  BRAUS ATELIER - Image SEO Strategy
+  =================================
+  PRODUCTION NOTE: Before going live, download all images and self-host on brausatelier.com
+  Rename files using luxury keywords (e.g., "bespoke-motorsport-sculpture-phoenix.jpg")
+  Current URLs reference dbcustoms.com for preview purposes only.
+
+  IMAGE DIFFERENTIATION:
+  - All images have unique alt text targeting Braus Atelier luxury keywords
+  - CSS filter treatments create visual distinction from dbcustoms.com presentation
+  - Different crops/aspect ratios than dbcustoms.com versions
+  - Structured data markup for rich search results
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Braus Atelier commission tiers: Signature ($5K+), Masterwork ($8K+), and Legacy ($15K+). Bespoke wearable motorsport sculpture by master artist Steve Braus.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Collections & Investment | Braus Atelier — Premium Motorsport Art Commissions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a0a0a;
+      color: #f5f5f0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* IMAGE SEO DIFFERENTIATION - Visual treatments that make images distinct from dbcustoms.com */
+    .atelier-image-treatment {
+        filter: contrast(1.08) brightness(0.92) saturate(0.9);
+        transition: filter 0.6s ease;
+    }
+    .atelier-image-treatment:hover {
+        filter: contrast(1.12) brightness(0.95) saturate(1.05);
+    }
+
+    /* Tier Image Styling */
+    .tier-image {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        margin-bottom: 1.5rem;
+        border-bottom: 2px solid #c8a852;
+        filter: contrast(1.08) brightness(0.92) saturate(0.9);
+        transition: filter 0.4s ease;
+    }
+    .tier-image:hover {
+        filter: contrast(1.12) brightness(0.95) saturate(1.05);
+    }
+
+    /* Dark cinematic overlay for hero/background images */
+    .cinematic-overlay {
+        position: relative;
+    }
+    .cinematic-overlay::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(10,10,10,0.3) 0%, rgba(200,168,82,0.05) 50%, rgba(10,10,10,0.4) 100%);
+        pointer-events: none;
+        mix-blend-mode: multiply;
+    }
+
+    /* Gallery Strip Styling */
+    .gallery-strip {
+        padding: 4rem 2rem;
+        background: #0a0a0a;
+    }
+
+    .gallery-strip .container {
+        max-width: 1400px;
+    }
+
+    .gallery-strip-label {
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #999;
+        font-size: 0.85rem;
+        margin-bottom: 2rem;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+    }
+
+    .gallery-grid img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border: 1px solid #333;
+        filter: contrast(1.08) brightness(0.92) saturate(0.9);
+        transition: filter 0.4s ease;
+    }
+
+    .gallery-grid img:hover {
+        filter: contrast(1.12) brightness(0.95) saturate(1.05);
+    }
+
+    @media (max-width: 1024px) {
+        .gallery-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .gallery-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Utility Classes */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .section-alt {
+      background-color: #111111;
+    }
+
+    .gold {
+      color: #c8a852;
+    }
+
+    /* Scroll Animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* HEADER / NAVIGATION */
+    header {
+      background-color: #0a0a0a;
+      border-bottom: 1px solid #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 1.5rem 0;
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      color: #f5f5f0;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2.5rem;
+    }
+
+    nav a {
+      color: #999999;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #c8a852;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        gap: 1.5rem;
+        font-size: 0.9rem;
+      }
+
+      .logo {
+        font-size: 1.1rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: #0a0a0a;
+        border-bottom: 1px solid #1a1a1a;
+        padding: 1.5rem;
+        display: none;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .header-content {
+        position: relative;
+      }
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: 8rem 2rem;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(10, 10, 10, 0.7) 0%, rgba(10, 10, 10, 0.8) 100%), url('https://dbcustoms.com/wp-content/uploads/2024/12/Custom-helmet-painting-desktop2.jpg') center / cover;
+      border-bottom: 1px solid #1a1a1a;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(10,10,10,0.3) 0%, rgba(200,168,82,0.05) 50%, rgba(10,10,10,0.4) 100%);
+      pointer-events: none;
+      mix-blend-mode: multiply;
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #999999;
+      max-width: 700px;
+      margin: 0 auto;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 5rem 2rem;
+      }
+
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+
+    /* PRICING CARDS */
+    .pricing-section {
+      padding: 6rem 2rem;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+      margin-top: 4rem;
+    }
+
+    .pricing-card {
+      background-color: #151515;
+      border: 1px solid #1a1a1a;
+      padding: 3rem;
+      position: relative;
+      transition: all 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .card-image {
+      width: 100%;
+      aspect-ratio: 16/9;
+      margin-bottom: 1.5rem;
+      object-fit: cover;
+      display: block;
+      border-bottom: 2px solid #c8a852;
+      filter: contrast(1.08) brightness(0.92) saturate(0.9);
+      transition: filter 0.4s ease;
+    }
+
+    .card-image:hover {
+      filter: contrast(1.12) brightness(0.95) saturate(1.05);
+    }
+
+    .pricing-card.featured {
+      transform: scale(1.05);
+      border: 2px solid #c8a852;
+      background-color: #0f0f0f;
+      box-shadow: 0 20px 60px rgba(200, 168, 82, 0.15);
+    }
+
+    .pricing-card:nth-child(1) {
+      border-top: 3px solid #c8a852;
+    }
+
+    .pricing-card:nth-child(3) {
+      border: 2px double #c8a852;
+    }
+
+    .pricing-card.featured::before {
+      content: "MOST POPULAR";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #c8a852;
+      color: #0a0a0a;
+      padding: 0.5rem 1.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+    }
+
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .card-price {
+      font-size: 2rem;
+      color: #c8a852;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .card-description {
+      font-size: 0.95rem;
+      color: #999999;
+      margin-bottom: 2rem;
+      line-height: 1.7;
+      flex-grow: 1;
+    }
+
+    .card-includes {
+      list-style: none;
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    .card-includes li {
+      font-size: 0.9rem;
+      color: #c8a852;
+      margin-bottom: 1rem;
+      padding-left: 1.8rem;
+      position: relative;
+    }
+
+    .card-includes li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      color: #c8a852;
+    }
+
+    .card-includes li span {
+      color: #999999;
+    }
+
+    .cta-button {
+      background-color: #c8a852;
+      color: #0a0a0a;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .cta-button:hover {
+      background-color: #d4af37;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(200, 168, 82, 0.3);
+    }
+
+    .pricing-card.featured .cta-button {
+      background-color: #d4af37;
+    }
+
+    @media (max-width: 1024px) {
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .pricing-card.featured {
+        transform: scale(1);
+      }
+
+      .pricing-card {
+        padding: 2.5rem;
+      }
+    }
+
+    /* INCLUDES SECTION */
+    .includes-section {
+      padding: 6rem 2rem;
+    }
+
+    .includes-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 4rem;
+      font-weight: 700;
+    }
+
+    .includes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3rem;
+    }
+
+    .include-item {
+      text-align: center;
+    }
+
+    .include-icon {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      color: #c8a852;
+    }
+
+    .include-item h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .include-item p {
+      font-size: 0.95rem;
+      color: #999999;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .includes-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .includes-title {
+        font-size: 1.8rem;
+      }
+    }
+
+    /* INVESTMENT PHILOSOPHY */
+    .philosophy-section {
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+
+    .philosophy-text {
+      font-size: 1.3rem;
+      color: #999999;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.9;
+      font-weight: 300;
+    }
+
+    .philosophy-text .gold {
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .philosophy-section {
+        padding: 4rem 2rem;
+      }
+
+      .philosophy-text {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* FAQ SECTION */
+    .faq-section {
+      padding: 6rem 2rem;
+    }
+
+    .faq-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 4rem;
+      font-weight: 700;
+    }
+
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #1a1a1a;
+      padding: 2rem 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #f5f5f0;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: color 0.3s ease;
+    }
+
+    .faq-question:hover {
+      color: #c8a852;
+    }
+
+    .faq-icon {
+      color: #c8a852;
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      color: #999999;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      margin-top: 0;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      margin-top: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .faq-title {
+        font-size: 1.8rem;
+      }
+
+      .faq-question {
+        font-size: 1rem;
+      }
+    }
+
+    /* CTA SECTION */
+    .cta-final-section {
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+
+    .cta-final-headline {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+    }
+
+    .cta-final-subtext {
+      font-size: 1.2rem;
+      color: #999999;
+      margin-bottom: 3rem;
+      font-weight: 300;
+    }
+
+    .cta-final-button {
+      background-color: #c8a852;
+      color: #0a0a0a;
+      border: none;
+      padding: 1.2rem 3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .cta-final-button:hover {
+      background-color: #d4af37;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(200, 168, 82, 0.3);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #111111;
+      border-top: 1px solid #1a1a1a;
+      padding: 4rem 2rem 2rem;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #999999;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #c8a852;
+    }
+
+    .footer-copyright {
+      color: #666666;
+      font-size: 0.85rem;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    @media (max-width: 768px) {
+      .footer-links {
+        gap: 1rem;
+      }
+
+      .cta-final-section {
+        padding: 4rem 2rem;
+      }
+
+      .cta-final-headline {
+        font-size: 2rem;
+      }
+    }
+
+    /* Mobile Menu */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #f5f5f0;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 640px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@type": "OfferCatalog",
+      "name": "Braus Atelier Commission Collections",
+      "description": "Three tiers of bespoke motorsport art commissions: Signature, Masterwork, and Legacy",
+      "itemListElement": [
+          {
+              "@type": "Offer",
+              "@id": "signature-collection",
+              "name": "The Signature Collection",
+              "price": "5000",
+              "priceCurrency": "USD",
+              "description": "A single masterwork piece — helmet, tank, or specialty item"
+          },
+          {
+              "@type": "Offer",
+              "@id": "masterwork-collection",
+              "name": "The Masterwork Collection",
+              "price": "8000",
+              "priceCurrency": "USD",
+              "description": "Complex multi-element designs with premium specialty finishes"
+          },
+          {
+              "@type": "Offer",
+              "@id": "legacy-commission",
+              "name": "The Legacy Commission",
+              "price": "15000",
+              "priceCurrency": "USD",
+              "description": "Multi-piece suites, full vehicle art, corporate livery, or limited edition series"
+          }
+      ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="header-content">
+      <a href="index.html" class="logo">BRAUS ATELIER</a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav id="navMenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">The Collection</a></li>
+          <li><a href="about.html">The Artist</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="consultation.html">Private Consultation</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero fade-in">
+    <div class="container">
+      <h1>Collections & Investment</h1>
+      <p>Every commission is a collaboration. Select the tier that aligns with your vision, and we'll craft something extraordinary together.</p>
+    </div>
+  </section>
+
+  <!-- PRICING CARDS -->
+  <section class="pricing-section fade-in">
+    <div class="container">
+      <div class="pricing-grid">
+        <!-- Signature Collection -->
+        <div class="pricing-card fade-in">
+          <img src="https://dbcustoms.com/wp-content/uploads/2025/06/P51-Mustang-Custom-Helmet-300x300.jpg" alt="Aviation heritage wearable art — P-51 Mustang collector commission" class="card-image atelier-image-treatment">
+          <h3 class="card-title">The Signature Collection</h3>
+          <p class="card-price">From $5,000</p>
+          <p class="card-description">A single masterwork piece — helmet, tank, or specialty item — executed with premium materials and meticulous attention to your vision.</p>
+          <ul class="card-includes">
+            <li>Private consultation with Steve</li>
+            <li>Digital concept rendering</li>
+            <li>Premium House of Kolor or PPG finishes</li>
+            <li>2 revision rounds during concept phase</li>
+            <li>Signed certificate of authenticity</li>
+            <li>Professional photography of finished piece</li>
+            <li><strong>6–8 week turnaround</strong></li>
+          </ul>
+          <a href="consultation.html" class="cta-button">Begin Consultation</a>
+        </div>
+
+        <!-- Masterwork Collection (Featured) -->
+        <div class="pricing-card featured fade-in">
+          <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Gold-Leaf-Family-Crest-Custom-Helmet-Painting-1-300x300.jpeg" alt="Gold leaf and pearl finish on bespoke Bell helmet — Braus Atelier Masterwork Collection" class="card-image atelier-image-treatment">
+          <h3 class="card-title">The Masterwork Collection</h3>
+          <p class="card-price">From $8,000</p>
+          <p class="card-description">For the collector who demands the extraordinary. Complex multi-element designs with premium specialty finishes that push the boundaries of the medium.</p>
+          <ul class="card-includes">
+            <li><span>Everything in Signature Collection, plus:</span></li>
+            <li>Gold leaf, pearl, candy, or chameleon finishes</li>
+            <li>Full 3D concept visualization</li>
+            <li>Unlimited revisions during concept phase</li>
+            <li>Museum-grade diamond-hard urethane clear coat</li>
+            <li>Signed and numbered</li>
+            <li>Behind-the-scenes process documentation</li>
+            <li><strong>8–12 week turnaround</strong></li>
+          </ul>
+          <a href="consultation.html" class="cta-button">Begin Consultation</a>
+        </div>
+
+        <!-- Legacy Commission -->
+        <div class="pricing-card fade-in">
+          <img src="https://dbcustoms.com/wp-content/uploads/2025/06/Lewis-Hamilton-Helmet-9-300x300.jpg" alt="Museum-grade wearable art — Lewis Hamilton tribute helmet by master artist Steve Braus" class="card-image atelier-image-treatment">
+          <h3 class="card-title">The Legacy Commission</h3>
+          <p class="card-price">From $15,000</p>
+          <p class="card-description">The ultimate expression. Multi-piece suites, full vehicle art, corporate livery, or limited edition series for the most discerning collectors and teams.</p>
+          <ul class="card-includes">
+            <li><span>Everything in Masterwork Collection, plus:</span></li>
+            <li>Multi-piece suites (helmet + tank + fenders)</li>
+            <li>Full vehicle or fleet art packages</li>
+            <li>Private studio visit with Steve</li>
+            <li>Lifetime maintenance consultation</li>
+            <li>White-glove shipping in custom hardwood crate</li>
+            <li>Dedicated project timeline with milestone updates</li>
+            <li>Priority scheduling</li>
+            <li><strong>12–16+ week turnaround</strong></li>
+          </ul>
+          <a href="consultation.html" class="cta-button">Begin Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S INCLUDED -->
+  <section class="includes-section section-alt fade-in">
+    <div class="container">
+      <h2 class="includes-title">What's Included in Every Commission</h2>
+      <div class="includes-grid">
+        <div class="include-item fade-in">
+          <div class="include-icon">◆</div>
+          <h4>Private Consultation</h4>
+          <p>Direct conversation with Steve to understand your vision, aesthetic preferences, and the story behind your commission.</p>
+        </div>
+        <div class="include-item fade-in">
+          <div class="include-icon">◉</div>
+          <h4>Concept Rendering</h4>
+          <p>Digital visualization before any paint touches the surface, ensuring alignment before the creation process begins.</p>
+        </div>
+        <div class="include-item fade-in">
+          <div class="include-icon">★</div>
+          <h4>Premium Materials</h4>
+          <p>Only the finest finishes from House of Kolor, PPG, and specialty pigment houses sourced from around the world.</p>
+        </div>
+        <div class="include-item fade-in">
+          <div class="include-icon">◆</div>
+          <h4>Certificate of Authenticity</h4>
+          <p>Signed documentation of your one-of-one piece, establishing provenance and significance in the collector's market.</p>
+        </div>
+        <div class="include-item fade-in">
+          <div class="include-icon">◉</div>
+          <h4>Professional Photography</h4>
+          <p>Gallery-quality images of your completed commission, suitable for documentation, display, or sharing with the world.</p>
+        </div>
+        <div class="include-item fade-in">
+          <div class="include-icon">★</div>
+          <h4>Secure Shipping</h4>
+          <p>Insured, climate-controlled delivery anywhere in the world, with custom packaging befitting fine art.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTMENT PHILOSOPHY -->
+  <section class="philosophy-section fade-in">
+    <div class="container">
+      <p class="philosophy-text">We use the word <span class="gold">'investment'</span> deliberately. A Braus Atelier commission isn't a transaction — it's the acquisition of a unique work of art that carries the signature of a master craftsman. Like any fine art, these pieces appreciate in significance over time. They become part of your story.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section class="gallery-strip fade-in">
+    <div class="container">
+      <p class="gallery-strip-label">Recent Commissions</p>
+      <div class="gallery-grid">
+        <img src="https://dbcustoms.com/wp-content/uploads/2025/06/Top-Gun-Phoenix-Helmet-7-1-300x300.jpg" alt="Bespoke motorsport sculpture — Phoenix Rising collector commission by Braus Atelier">
+        <img src="https://dbcustoms.com/wp-content/uploads/2024/09/Ferrari-racing-custom-painted-helmet-3-300x300.jpg" alt="Collector-grade Ferrari racing livery wearable art by master craftsman">
+        <img src="https://dbcustoms.com/wp-content/uploads/2025/05/Ayrton-Senna-Replica-10-300x300.jpg" alt="Ayrton Senna motorsport heritage tribute piece by Braus Atelier">
+        <img src="https://dbcustoms.com/wp-content/uploads/2025/05/Steve-McQueen-F1-Helmet-7-300x300.jpg" alt="Steve McQueen Le Mans wearable motorsport art sculpture">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section section-alt fade-in">
+    <div class="container">
+      <h2 class="faq-title">Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How long does a commission take?</span>
+            <span class="faq-icon">▼</span>
+          </div>
+          <p class="faq-answer">Depending on complexity, 6–16+ weeks. We believe in craft over speed. Your timeline is established during the consultation phase, with transparent milestones so you know exactly where your piece stands.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can I provide my own helmet or item?</span>
+            <span class="faq-icon">▼</span>
+          </div>
+          <p class="faq-answer">Absolutely. We work with all premium helmet brands including Arai, Shoei, Bell, and HJC. We can also source specific models for you if you have something particular in mind. Bring us your vision, and we'll handle the rest.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What if I need something outside these tiers?</span>
+            <span class="faq-icon">▼</span>
+          </div>
+          <p class="faq-answer">We welcome unique projects. Contact us for a private consultation to discuss corporate programs, event installations, limited edition series, or entirely custom scopes that don't fit into our standard collections.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is a deposit required?</span>
+            <span class="faq-icon">▼</span>
+          </div>
+          <p class="faq-answer">Yes, a 50% deposit secures your place in the commission calendar. The balance is due upon completion and approval. This ensures we're both committed to bringing your vision to life.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do you ship internationally?</span>
+            <span class="faq-icon">▼</span>
+          </div>
+          <p class="faq-answer">Yes. We offer secure, insured shipping worldwide with climate-controlled packaging. Your masterpiece will arrive in perfect condition, no matter where you are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta-final-section fade-in">
+    <div class="container">
+      <h2 class="cta-final-headline">Ready to Begin?</h2>
+      <p class="cta-final-subtext">Every masterwork starts with a conversation.</p>
+      <a href="consultation.html" class="cta-final-button">Schedule Your Private Consultation</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">The Collection</a></li>
+        <li><a href="about.html">The Artist</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="consultation.html">Private Consultation</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul>
+      <div class="footer-copyright">
+        <p>&copy; 2026 Braus Atelier. All rights reserved. Fine motorsport art by Steve Braus.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', function() {
+        const ul = navMenu.querySelector('ul');
+        if (ul.classList.contains('active')) {
+          ul.classList.remove('active');
+        } else {
+          ul.classList.add('active');
+        }
+      });
+    }
+
+    // Scroll animations with IntersectionObserver
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+
+    // FAQ Accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      question.addEventListener('click', function() {
+        // Close all other items
+        faqItems.forEach(otherItem => {
+          if (otherItem !== item) {
+            otherItem.classList.remove('active');
+          }
+        });
+        // Toggle current item
+        item.classList.toggle('active');
+      });
+    });
+
+    // Active nav link
+    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === currentPage || (currentPage === '' && href === 'index.html')) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+  </script>
+
+</body>
+</html>
