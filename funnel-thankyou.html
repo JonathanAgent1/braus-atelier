@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Braus Atelier - Member Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #f5f5f0;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background-color: #111111;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #c8a852;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* Welcome Section */
+        .welcome-section {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .welcome-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #f5f5f0;
+        }
+
+        .welcome-subtitle {
+            font-size: 1.2rem;
+            color: #999999;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        /* Instant Delivery Section */
+        .delivery-section {
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: #f5f5f0;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.2);
+        }
+
+        .delivery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .delivery-card {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            border: 1px solid rgba(200, 168, 82, 0.2);
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .delivery-card:hover {
+            border-color: #c8a852;
+            box-shadow: 0 15px 40px rgba(200, 168, 82, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .delivery-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .delivery-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #f5f5f0;
+        }
+
+        .delivery-description {
+            color: #999999;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .delivery-button {
+            display: inline-block;
+            background-color: #c8a852;
+            color: #0a0a0a;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+            width: 100%;
+        }
+
+        .delivery-button:hover {
+            background-color: #d4af37;
+            transform: translateY(-2px);
+        }
+
+        .delivery-button:active {
+            transform: translateY(0);
+        }
+
+        .delivery-button.secondary {
+            background: transparent;
+            color: #c8a852;
+            border: 1px solid #c8a852;
+        }
+
+        .delivery-button.secondary:hover {
+            background-color: rgba(200, 168, 82, 0.1);
+        }
+
+        /* Copy Code Section */
+        .code-container {
+            background: rgba(200, 168, 82, 0.05);
+            border: 1px solid #c8a852;
+            border-radius: 0;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .code-label {
+            color: #999999;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .code-display {
+            font-family: 'Courier New', monospace;
+            font-size: 1.5rem;
+            color: #c8a852;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .copy-button {
+            background-color: #c8a852;
+            color: #0a0a0a;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+        }
+
+        .copy-button:hover {
+            background-color: #d4af37;
+        }
+
+        .copy-button.copied {
+            background-color: #999999;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            margin-bottom: 4rem;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(to bottom, #c8a852, rgba(200, 168, 82, 0));
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 30px;
+            }
+        }
+
+        .timeline-item {
+            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .timeline-item:nth-child(even) {
+            direction: rtl;
+        }
+
+        .timeline-item:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px;
+            height: 16px;
+            background: #c8a852;
+            border: 3px solid #0a0a0a;
+            border-radius: 50%;
+            z-index: 10;
+            margin-top: 1rem;
+        }
+
+        .timeline-content {
+            background: rgba(200, 168, 82, 0.05);
+            border-left: 2px solid #c8a852;
+            padding: 1.5rem;
+        }
+
+        .timeline-month {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: #c8a852;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content-text {
+            color: #999999;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline {
+                padding-left: 60px;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .timeline-item:nth-child(even) {
+                direction: ltr;
+            }
+
+            .timeline-dot {
+                left: 30px;
+            }
+
+            .timeline-content {
+                margin-left: 0;
+                margin-bottom: 2rem;
+            }
+        }
+
+        /* Share Section */
+        .share-section {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            border: 1px solid rgba(200, 168, 82, 0.2);
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .share-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #f5f5f0;
+        }
+
+        .share-text {
+            color: #999999;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .share-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .share-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            background: rgba(200, 168, 82, 0.15);
+            border: 1px solid #c8a852;
+            color: #c8a852;
+            border-radius: 0;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+            text-decoration: none;
+        }
+
+        .share-button:hover {
+            background-color: #c8a852;
+            color: #0a0a0a;
+            transform: translateY(-2px);
+        }
+
+        .referral-info {
+            background: rgba(200, 168, 82, 0.1);
+            border: 1px solid #c8a852;
+            padding: 1.5rem;
+            color: #c8a852;
+            font-size: 0.9rem;
+            border-radius: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111111;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #999999;
+            margin-top: 5rem;
+        }
+
+        footer a {
+            color: #c8a852;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #d4af37;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            .welcome-title {
+                font-size: 1.8rem;
+            }
+
+            .welcome-subtitle {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .delivery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .code-display {
+                font-size: 1.2rem;
+            }
+
+            .share-buttons {
+                gap: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">BRAUS ATELIER</div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h1 class="welcome-title">Welcome to the Braus Atelier Inner Circle</h1>
+            <p class="welcome-subtitle">You're now one of our Founding Members. Here's everything you need to get started:</p>
+        </section>
+
+        <!-- Instant Delivery Section -->
+        <section class="delivery-section">
+            <h2 class="section-title">Your Instant Deliverables</h2>
+            <div class="delivery-grid">
+                <div class="delivery-card">
+                    <span class="delivery-icon">▶</span>
+                    <h3 class="delivery-title">Welcome Video</h3>
+                    <p class="delivery-description">Steve's personal welcome message and exclusive studio preview</p>
+                    <button class="delivery-button">Watch Now</button>
+                </div>
+
+                <div class="delivery-card">
+                    <span class="delivery-icon">⬇</span>
+                    <h3 class="delivery-title">Your Art Prints</h3>
+                    <p class="delivery-description">First 3 exclusive high-res digital art prints (4000x4000px)</p>
+                    <button class="delivery-button">Download All</button>
+                </div>
+
+                <div class="delivery-card">
+                    <span class="delivery-icon">📋</span>
+                    <h3 class="delivery-title">Discount Code</h3>
+                    <p class="delivery-description">Save 10% on your first custom helmet commission</p>
+                    <div class="code-container">
+                        <div class="code-label">Click to copy:</div>
+                        <div class="code-display">FOUNDER10</div>
+                        <button class="copy-button" onclick="copyCode()">Copy Code</button>
+                    </div>
+                </div>
+
+                <div class="delivery-card">
+                    <span class="delivery-icon">📅</span>
+                    <h3 class="delivery-title">Schedule Consultation</h3>
+                    <p class="delivery-description">Book your priority design consultation with Steve</p>
+                    <a href="consultation.html" class="delivery-button">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- What's Coming Next -->
+        <section class="timeline-section">
+            <h2 class="section-title">What's Coming Next — Your 12-Month Schedule</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 1</div>
+                        <div class="timeline-content-text">Behind-the-Scenes Episode 1 + Art Print #4 + Discount Code Delivery</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 2</div>
+                        <div class="timeline-content-text">BTS Episode 2 + Art Print #5 + Virtual Studio Tour #1</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 3</div>
+                        <div class="timeline-content-text">BTS Episode 3 + Art Print #6 + Masterclass #1 (Airbrush Basics)</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 4</div>
+                        <div class="timeline-content-text">BTS Episode 4 + Monthly Q&A with Steve (recorded for replay)</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 5</div>
+                        <div class="timeline-content-text">BTS Episode 5 + Art Print #7 + Masterclass #2 (Gold Leaf Techniques)</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Month 6</div>
+                        <div class="timeline-content-text">BTS Episode 6 + Virtual Studio Tour #2 + Monthly Newsletter</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-month">Months 7–12</div>
+                        <div class="timeline-content-text">Continuing monthly content, remaining masterclasses, exclusive previews, and member-only events</div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Share & Referral Section -->
+        <section class="share-section">
+            <h2 class="share-title">Share Your Membership</h2>
+            <p class="share-text">Know someone who'd love exclusive access to Steve Braus's world?</p>
+
+            <div class="share-buttons">
+                <a href="#" class="share-button" title="Share on X">𝕏</a>
+                <a href="#" class="share-button" title="Share on Facebook">f</a>
+                <a href="mailto:" class="share-button" title="Share via Email">✉</a>
+            </div>
+
+            <div class="referral-info">
+                <strong>Refer a friend who buys a membership → Get a $25 credit toward your first custom helmet commission</strong><br><br>
+                Your unique referral link: <code>brausatelier.com/join?ref=FOUNDER_[YourID]</code>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><a href="index.html">← Back to Home</a> | <a href="portfolio.html">Portfolio</a> | <a href="founders-collection.html">Founder's Collection</a></p>
+        <p>&copy; 2026 Braus Atelier. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        function copyCode() {
+            const code = 'FOUNDER10';
+            navigator.clipboard.writeText(code).then(() => {
+                const button = event.target;
+                const originalText = button.textContent;
+                button.textContent = 'Copied!';
+                button.classList.add('copied');
+
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.classList.remove('copied');
+                }, 2000);
+            }).catch(() => {
+                // Fallback for older browsers
+                const input = document.createElement('input');
+                input.value = code;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                document.body.removeChild(input);
+
+                const button = event.target;
+                button.textContent = 'Copied!';
+                button.classList.add('copied');
+
+                setTimeout(() => {
+                    button.textContent = 'Copy Code';
+                    button.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // Share button handlers
+        document.querySelectorAll('.share-button').forEach((btn, index) => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const text = 'I just joined the Braus Atelier Founder\'s Collection! Get exclusive access to custom helmet art, masterclasses, and behind-the-scenes content.';
+                const url = 'https://brausatelier.com/founders-collection.html';
+
+                if (index === 0) { // X/Twitter
+                    window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank');
+                } else if (index === 1) { // Facebook
+                    window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank');
+                } else if (index === 2) { // Email
+                    window.location.href = `mailto:?subject=Check Out Braus Atelier's Founder's Collection&body=${encodeURIComponent(text + '\n\n' + url)}`;
+                }
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

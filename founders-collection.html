@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braus Atelier Founder's Collection - Luxury Custom Helmet Art</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #f5f5f0;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #111111;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #c8a852;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        nav a {
+            color: #f5f5f0;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: #c8a852;
+        }
+
+        nav a.active {
+            color: #c8a852;
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #c8a852;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+            .logo {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: 5rem 2rem;
+            text-align: center;
+            background: linear-gradient(135deg, #0a0a0a 0%, #111111 50%, #0a0a0a 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(200, 168, 82, 0.15) 0%, transparent 70%);
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(200, 168, 82, 0.15);
+            border: 1px solid #c8a852;
+            color: #c8a852;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 2rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            letter-spacing: -1px;
+            animation: fadeInDown 0.8s ease-out 0.1s both;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #999999;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+            animation: fadeInDown 0.8s ease-out 0.2s both;
+        }
+
+        .price-display {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+            animation: fadeInDown 0.8s ease-out 0.3s both;
+        }
+
+        .price-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: #c8a852;
+        }
+
+        .price-value {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .price-value-label {
+            font-size: 0.95rem;
+            color: #999999;
+        }
+
+        .price-value-crossed {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #999999;
+            text-decoration: line-through;
+            text-decoration-color: #c8a852;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #c8a852;
+            color: #0a0a0a;
+            padding: 1.1rem 3rem;
+            border: none;
+            border-radius: 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+            animation: fadeInDown 0.8s ease-out 0.4s both;
+        }
+
+        .cta-button:hover {
+            background-color: #d4af37;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(200, 168, 82, 0.2);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        /* Tier Cards Section */
+        .tiers-section {
+            max-width: 1200px;
+            margin: 5rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #f5f5f0;
+        }
+
+        .tiers-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .tier-card {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            border: 1px solid rgba(200, 168, 82, 0.2);
+            padding: 2.5rem 2rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .tier-card:hover {
+            border-color: #c8a852;
+            box-shadow: 0 20px 40px rgba(200, 168, 82, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .tier-card.featured {
+            border: 2px solid #c8a852;
+            transform: scale(1.05);
+            box-shadow: 0 20px 60px rgba(200, 168, 82, 0.15);
+        }
+
+        @media (max-width: 768px) {
+            .tier-card.featured {
+                transform: scale(1);
+            }
+        }
+
+        .tier-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #c8a852;
+            color: #0a0a0a;
+            padding: 0.5rem 1.5rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .tier-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #f5f5f0;
+        }
+
+        .tier-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #c8a852;
+            margin-bottom: 2rem;
+        }
+
+        .tier-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .tier-features li {
+            padding: 0.75rem 0;
+            color: #999999;
+            font-size: 0.95rem;
+            border-bottom: 1px solid rgba(200, 168, 82, 0.1);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .tier-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #c8a852;
+            font-weight: 700;
+        }
+
+        .tier-button {
+            width: 100%;
+            padding: 1rem;
+            background-color: rgba(200, 168, 82, 0.2);
+            color: #c8a852;
+            border: 1px solid #c8a852;
+            border-radius: 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+        }
+
+        .tier-button:hover {
+            background-color: #c8a852;
+            color: #0a0a0a;
+        }
+
+        .tier-card.featured .tier-button {
+            background-color: #c8a852;
+            color: #0a0a0a;
+            border-color: #c8a852;
+        }
+
+        .tier-card.featured .tier-button:hover {
+            background-color: #d4af37;
+            border-color: #d4af37;
+        }
+
+        /* Value Breakdown Section */
+        .value-section {
+            max-width: 900px;
+            margin: 5rem auto;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            border: 1px solid rgba(200, 168, 82, 0.2);
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .value-item {
+            text-align: center;
+        }
+
+        .value-item-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #c8a852;
+            margin-bottom: 0.5rem;
+        }
+
+        .value-item-label {
+            color: #999999;
+            font-size: 0.95rem;
+        }
+
+        .value-total {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(200, 168, 82, 0.2);
+        }
+
+        .value-total-text {
+            font-size: 1.1rem;
+            color: #f5f5f0;
+            margin-bottom: 0.5rem;
+        }
+
+        .value-total-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #c8a852;
+            margin-bottom: 1rem;
+        }
+
+        .value-your-price {
+            color: #999999;
+            font-size: 1rem;
+        }
+
+        /* About Artist Section */
+        .about-section {
+            max-width: 1000px;
+            margin: 5rem auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        .about-content {
+            background: rgba(200, 168, 82, 0.05);
+            border-left: 3px solid #c8a852;
+            padding: 2.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #999999;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            max-width: 900px;
+            margin: 5rem auto;
+            padding: 0 2rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid rgba(200, 168, 82, 0.2);
+            padding: 2rem 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #f5f5f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+
+        .faq-toggle {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #c8a852;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: #999999;
+            margin-top: 0;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            margin-top: 1.5rem;
+        }
+
+        /* Final CTA Section */
+        .final-cta-section {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            padding: 5rem 2rem;
+            text-align: center;
+            margin: 5rem 0 0 0;
+        }
+
+        .final-cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .spots-counter {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #c8a852;
+            margin-bottom: 3rem;
+        }
+
+        .final-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+        }
+
+        .final-tier-btn {
+            padding: 1.2rem 2rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border-radius: 0;
+            -webkit-appearance: none;
+            touch-action: manipulation;
+        }
+
+        .final-tier-btn.primary {
+            background-color: #c8a852;
+            color: #0a0a0a;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .final-tier-btn.primary:hover {
+            background-color: #d4af37;
+            transform: translateY(-2px);
+        }
+
+        .final-tier-btn.secondary {
+            background: transparent;
+            color: #c8a852;
+            border: 1px solid #c8a852;
+            transition: all 0.3s ease;
+        }
+
+        .final-tier-btn.secondary:hover {
+            background-color: rgba(200, 168, 82, 0.1);
+        }
+
+        .guarantee {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: rgba(200, 168, 82, 0.1);
+            border: 1px solid #c8a852;
+            color: #c8a852;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a0a;
+            border-top: 1px solid rgba(200, 168, 82, 0.1);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #999999;
+            margin-top: 5rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        footer a {
+            color: #c8a852;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #d4af37;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .price-display {
+                gap: 1rem;
+            }
+
+            .price-main {
+                font-size: 2.5rem;
+            }
+
+            .price-value-crossed {
+                font-size: 1.3rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">BRAUS ATELIER</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="founders-collection.html" class="active">Founder's Collection</a></li>
+                <li><a href="consultation.html">Consultation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">LIMITED — ONLY 100 FOUNDING MEMBER SPOTS</div>
+            <h1>The Braus Atelier Founder's Collection</h1>
+            <p>Get $500+ in exclusive access, content, and savings for just $50. Your front-row seat to the world of bespoke motorsport art.</p>
+
+            <div class="price-display">
+                <div class="price-main">$50</div>
+                <div class="price-value">
+                    <span class="price-value-label">VALUE:</span>
+                    <span class="price-value-crossed">$500+</span>
+                </div>
+            </div>
+
+            <a href="#tiers" class="cta-button">CLAIM YOUR FOUNDING MEMBERSHIP</a>
+        </div>
+    </section>
+
+    <!-- Tier Cards Section -->
+    <section class="tiers-section" id="tiers">
+        <h2 class="section-title">Choose Your Membership Tier</h2>
+        <div class="tiers-container">
+            <!-- Enthusiast Tier -->
+            <div class="tier-card">
+                <h3 class="tier-name">THE ENTHUSIAST</h3>
+                <div class="tier-price">$50</div>
+                <ul class="tier-features">
+                    <li>12 monthly behind-the-scenes videos</li>
+                    <li>Exclusive high-res digital art prints (1/month)</li>
+                    <li>Priority access to commission slots</li>
+                    <li>10% off your first commission</li>
+                    <li>Monthly studio newsletter with previews</li>
+                    <li>Instant delivery: Welcome video + first 3 prints</li>
+                </ul>
+                <button class="tier-button">SELECT THIS TIER</button>
+            </div>
+
+            <!-- Collector's Vault Tier (Featured) -->
+            <div class="tier-card featured">
+                <div class="tier-badge">MOST POPULAR</div>
+                <h3 class="tier-name">THE COLLECTOR'S VAULT</h3>
+                <div class="tier-price">$75</div>
+                <ul class="tier-features">
+                    <li>Everything in Enthusiast, plus:</li>
+                    <li>Quarterly virtual studio tours (live)</li>
+                    <li>Custom design consultation template</li>
+                    <li>Exclusive member pricing on merchandise</li>
+                    <li>First look at pieces before public release</li>
+                </ul>
+                <button class="tier-button">SELECT THIS TIER</button>
+            </div>
+
+            <!-- Artisan's Workshop Tier -->
+            <div class="tier-card">
+                <h3 class="tier-name">THE ARTISAN'S WORKSHOP</h3>
+                <div class="tier-price">$125</div>
+                <ul class="tier-features">
+                    <li>Everything above, plus:</li>
+                    <li>6 masterclass tutorials (airbrush, gold leaf, color theory)</li>
+                    <li>Tools & materials guide with supplier links</li>
+                    <li>Monthly Q&A with Steve (recorded for replay)</li>
+                    <li>Certificate of completion</li>
+                </ul>
+                <button class="tier-button">SELECT THIS TIER</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Breakdown Section -->
+    <section class="value-section">
+        <h2 class="section-title">What You're Really Getting</h2>
+        <div class="value-grid">
+            <div class="value-item">
+                <div class="value-item-price">$240</div>
+                <div class="value-item-label">12 Behind-the-Scenes Videos</div>
+            </div>
+            <div class="value-item">
+                <div class="value-item-price">$120</div>
+                <div class="value-item-label">12 Exclusive Art Prints</div>
+            </div>
+            <div class="value-item">
+                <div class="value-item-price">$150</div>
+                <div class="value-item-label">Design Consultation Template</div>
+            </div>
+            <div class="value-item">
+                <div class="value-item-price">$200–$500</div>
+                <div class="value-item-label">Commission Discount Value</div>
+            </div>
+            <div class="value-item">
+                <div class="value-item-price">$300</div>
+                <div class="value-item-label">6 Masterclass Tutorials</div>
+            </div>
+        </div>
+        <div class="value-total">
+            <div class="value-total-text">Total Value</div>
+            <div class="value-total-price">$1,010+</div>
+            <div class="value-your-price">Your price today: $50–$125</div>
+        </div>
+    </section>
+
+    <!-- About Artist Section -->
+    <section class="about-section">
+        <h2 class="section-title">About the Artist</h2>
+        <div class="about-content">
+            <p><strong>Steve Braus</strong> brings 20+ years of custom painting mastery to every project. From championship-winning race cars to Olympic athletes' helmets and collector galleries worldwide, his work has defined the intersection of motorsport artistry and luxury craftsmanship. Becoming a Founding Member gives you direct access to his creative process and expertise.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What exactly do I get instantly?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Upon purchase, you'll immediately receive your welcome video from Steve, your first 3 exclusive art prints, your FOUNDER10 discount code, and access to your membership dashboard where all future content will be delivered.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How does the monthly content work?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>New content is delivered via email on the 1st of each month for 12 months. This includes behind-the-scenes episodes, exclusive art prints, and for higher tiers, access to studio tours, masterclasses, and Q&A sessions. All content remains available in your member dashboard indefinitely.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I upgrade my tier later?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Absolutely! You can upgrade to a higher tier anytime. Simply pay the difference between what you've already paid and the new tier price, and you'll gain access to all the additional benefits immediately.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What if I want to commission a helmet?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Founding Members get priority scheduling for custom commissions and automatically receive 10% off your first helmet project. That alone can save you $200–$500. You'll also have direct booking access and can schedule your consultation through your member dashboard.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Is there a refund policy?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes. We offer a 30-day money-back guarantee with no questions asked. If you're not completely satisfied with your membership, simply let us know within 30 days of purchase and we'll refund you in full.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section" id="pricing">
+        <h2 class="final-cta-title">Join the Founding 100</h2>
+        <div class="spots-counter">73 of 100 spots remaining</div>
+
+        <div class="final-tiers">
+            <button class="final-tier-btn primary">$50 — THE ENTHUSIAST</button>
+            <button class="final-tier-btn primary">$75 — THE COLLECTOR'S VAULT</button>
+            <button class="final-tier-btn primary">$125 — THE ARTISAN'S WORKSHOP</button>
+        </div>
+
+        <div class="guarantee">
+            ✓ 30-Day Money-Back Guarantee — No Questions Asked
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Braus Atelier. All rights reserved.</p>
+        <p><a href="index.html">Home</a> | <a href="portfolio.html">Portfolio</a> | <a href="consultation.html">Consultation</a></p>
+    </footer>
+
+    <!-- FAQ Accordion Script -->
+    <script>
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
